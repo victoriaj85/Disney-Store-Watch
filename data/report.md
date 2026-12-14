@@ -1,34 +1,101 @@
-CHANGES: 6 new arrivals · 0 featured · 41 other catalog adds · 7 price · 2 stock
-# Disney Store watch — 2026-12-13T23:46:52.970Z
+CHANGES: 17 new arrivals · 0 featured · 24 other catalog adds · 5 price · 0 stock
+# Disney Store watch — 2026-12-14T17:24:15.455Z
 
-New Arrivals grid: 416 items scanned (site says 416) · Featured/Coming Soon page: 0 · Catalog sitemap: 4641 products
+New Arrivals grid: 422 items scanned (site says 422) · Featured/Coming Soon page: 0 · Catalog sitemap: 4627 products
 
-## NEW on the New Arrivals page (6)
-- Mickey Mouse and Friends Beanie for Kids – Disneyland — $24.99 [:Low Stock] — Mickey Mouse — online - in_stock — https://www.disneystore.com/mickey-mouse-and-friends-beanie-for-kids-disneyland-445071152638.html
-- Walt Disney, the Dreamer Zip Hoodie for Adults – Walt Disney World — $69.99 — Jackets & Sweaters — online - in_stock — https://www.disneystore.com/walt-disney-the-dreamer-zip-hoodie-for-adults-walt-disney-world-5201107691267M.html
-- Mickey Mouse Icon Baseball Cap for Adults – Walt Disney World – Maroon — $32.99 [:Low Stock] — Mickey Mouse — online - in_stock — https://www.disneystore.com/mickey-mouse-icon-baseball-cap-for-adults-walt-disney-world-maroon-445001151564.html
-- Buzz Lightyear – New York Jets T-shirt for Adults – Relaxed Fit – Disney | Champion NFL — $29.99 — Buzz Lightyear — online - in_stock — https://www.disneystore.com/buzz-lightyear-new-york-jets-t-shirt-for-adults-relaxed-fit-disney-champion-nfl-5205108501626M.html
-- Buzz Lightyear – New York Jets All Star Pullover Sweatshirt for Adults – Disney | Champion NFL — $59.99 — Buzz Lightyear — online - in_stock — https://www.disneystore.com/buzz-lightyear-new-york-jets-all-star-pullover-sweatshirt-for-adults-disney-champion-nfl-5201108501627M.html
-- Sulley – Los Angeles Rams All Star Pullover Sweatshirt for Women – Disney | Champion NFL — $74.99 — Sulley — online - in_stock — https://www.disneystore.com/sulley-los-angeles-rams-all-star-pullover-sweatshirt-for-women-disney-champion-nfl-5102108501759M.html
+## NEW on the New Arrivals page (17)
+- Shin Hati Legacy LIGHTSABER Hilt – Star Wars: Ahsoka — $159.99 — Lightsabers and Relics — online - in_stock — https://www.disneystore.com/shin-hati-legacy-lightsaber-hilt-star-wars-ahsoka-418141423747.html
+- Mickey and Minnie Mouse Plush with Heart Pillow – Valentine's Day — $59.99 — Mickey Mouse.Minnie Mouse — online - in_stock — https://www.disneystore.com/mickey-and-minnie-mouse-plush-with-heart-pillow-valentines-day-415162002890.html
+- Mickey Mouse Knit Beanie and Gloves Set for Kids — $22.99 — Mickey Mouse — online - in_stock — https://www.disneystore.com/mickey-mouse-knit-beanie-and-gloves-set-for-kids-445071209820.html
+- Walt Disney World Main Street Confectionery Light-Up Figure – Disney Signature Collectibles Small Kingdoms — $129.00 — Figurines — online - in_stock — https://www.disneystore.com/walt-disney-world-main-street-confectionery-light-up-figure-disney-signature-collectibles-small-kingdoms-436000866627.html
+- Minnie Mouse Headband Plush – Mini 4 3/4'' — $13.99 — Minnie Mouse — online - in_stock — https://www.disneystore.com/minnie-mouse-headband-plush-mini-4-34-445039305717.html
+- Walt Disney World Railroad Station Light-Up Figure – Disney Signature Collectibles Small Kingdoms — $179.00 — Figurines — online - in_stock — https://www.disneystore.com/walt-disney-world-railroad-station-light-up-figure-disney-signature-collectibles-small-kingdoms-436000866702.html
+- Mickey Mouse Headband Plush – Mini 4'' — $13.99 — Mickey Mouse — online - in_stock — https://www.disneystore.com/mickey-mouse-headband-plush-mini-4-445039818064.html
+- Donald and Daisy Duck Plush with Heart Pillow – Valentine's Day — $59.99 — Donald Duck.Daisy Duck — online - in_stock — https://www.disneystore.com/donald-and-daisy-duck-plush-with-heart-pillow-valentines-day-415162002975.html
+- Night Trooper Helmet for Adults – Star Wars: Galaxy's Edge — $119.99 — Lightsabers and Relics — online - in_stock — https://www.disneystore.com/night-trooper-helmet-for-adults-star-wars-galaxys-edge-418141424812.html
+- Mickey Mouse Valentine's Day 2027 Plush – 15'' – Exclusive — $29.99 — Mickey Mouse — online - in_stock — https://www.disneystore.com/mickey-mouse-valentines-day-2027-plush-15-exclusive-415131148376.html
+- Minnie Mouse Valentine's Day 2027 Plush – 16'' – Exclusive — $29.99 — Minnie Mouse — online - in_stock — https://www.disneystore.com/minnie-mouse-valentines-day-2027-plush-16-exclusive-415131148529.html
+- Mickey Mouse World Travel Retro Trip Vacation T-Shirt – Customized — $29.99 [Personalize] — Mickey Mouse — online - in_stock — https://www.disneystore.com/mickey-mouse-world-travel-retro-trip-vacation-t-shirt-customized-700000368SSCG.html
+- Minnie Mouse Cheer Team Cheerleading Competition T-Shirt – Customized — $19.99 [Personalize] — Minnie Mouse — online - in_stock — https://www.disneystore.com/minnie-mouse-cheer-team-cheerleading-competition-t-shirt-customized-700000366KTCG.html
+- Marvel Avengers: Doomsday Doctor Doom Long Live Latveria Pullover Hoodie – Customized — $44.99 — Doctor Doom — online - in_stock — https://www.disneystore.com/marvel-avengers-doomsday-doctor-doom-long-live-latveria-pullover-hoodie-customized-700000364FLCG.html
+- Mickey Mouse Football Helmet #28 Sports T-Shirt – Customized — $29.99 [Personalize] — Mickey Mouse — online - in_stock — https://www.disneystore.com/mickey-mouse-football-helmet-28-sports-t-shirt-customized-700000367SSCG.html
+- Marvel Avengers: Doomsday A-Symbol Logo Pullover Hoodie – Customized — $44.99 — Doctor Doom — online - in_stock — https://www.disneystore.com/marvel-avengers-doomsday-a-symbol-logo-pullover-hoodie-customized-700000365FLCG.html
+- Wreck-It Ralph – New York Giants T-shirt for Adults – Relaxed Fit – Disney | Champion NFL — $29.99 — Ralph — online - in_stock — https://www.disneystore.com/wreck-it-ralph-new-york-giants-t-shirt-for-adults-relaxed-fit-disney-champion-nfl-5205108501625M.html
 
 ## New on the Featured / Coming Soon page (0)
 - none
 
-## New in the full catalog (not on New Arrivals) (41)
+## New in the full catalog (not on New Arrivals) (24)
+- anna costume for adults by disguise frozen — https://www.disneystore.com/anna-costume-for-adults-by-disguise-frozen-5500055630538M.html
+- ariel costume bodysuit for baby the little mermaid — https://www.disneystore.com/ariel-costume-bodysuit-for-baby-the-little-mermaid-5501057390508M.html
+- bandit pullover hoodie for adults bluey walt disney world — https://www.disneystore.com/bandit-pullover-hoodie-for-adults-bluey-walt-disney-world-5201047471194M.html
+- disneyland 70th anniversary knit cardigan for adults by our universe — https://www.disneystore.com/disneyland-70th-anniversary-knit-cardigan-for-adults-by-our-universe-5202057750762M.html
+- endor mug by starbucks discovery series star wars — https://www.disneystore.com/endor-mug-by-starbucks-discovery-series-star-wars-433130742708.html
+- fantasyland castle jogger shorts for adults by spirit jersey — https://www.disneystore.com/fantasyland-castle-jogger-shorts-for-adults-by-spirit-jersey-5100058381433M.html
+- hocus pocus amuck mug — https://www.disneystore.com/hocus-pocus-amuck-mug-433110855657.html
+- maleficent deluxe costume for adults by disguise sleeping beauty — https://www.disneystore.com/maleficent-deluxe-costume-for-adults-by-disguise-sleeping-beauty-5500055630551M.html
+- mickey mouse and friends merry pullover sweatshirt for women — https://www.disneystore.com/mickey-mouse-and-friends-merry-pullover-sweatshirt-for-women-5102056301512M.html
+- mickey mouse halloween button down shirt for adults — https://www.disneystore.com/mickey-mouse-halloween-button-down-shirt-for-adults-5207107691132M.html
+- mickey mouse halloween pj pals for kids — https://www.disneystore.com/mickey-mouse-halloween-pj-pals-for-kids-2405057390779M.html
+- mickey mouse icon clogs for adults by crocs butter yellow — https://www.disneystore.com/mickey-mouse-icon-clogs-for-adults-by-crocs-butter-yellow-4202105850958M.html
+- mickey mouse icon wreath allover print lounge pants for women — https://www.disneystore.com/mickey-mouse-icon-wreath-allover-print-lounge-pants-for-women-5104057391383M.html
+- mickey mouse my first christmas 2026 holiday plush 11 — https://www.disneystore.com/mickey-mouse-my-first-christmas-2026-holiday-plush-11-415131157767.html
+- minnie mouse dri fit polo shirt for women by nike — https://www.disneystore.com/minnie-mouse-dri-fit-polo-shirt-for-women-by-nike-5106107750896M.html
+- minnie mouse halloween pullover sweatshirt for girls — https://www.disneystore.com/minnie-mouse-halloween-pullover-sweatshirt-for-girls-5003106031186M.html
+- minnie mouse plaid holiday ear headband for adults — https://www.disneystore.com/minnie-mouse-plaid-holiday-ear-headband-for-adults-445031420449.html
+- santa minnie mouse plaid holiday nightshirt for girls personalized — https://www.disneystore.com/santa-minnie-mouse-plaid-holiday-nightshirt-for-girls-personalized-5005057391231M.html
+- sorcerer mickey mouse plush duck ornament fantasia — https://www.disneystore.com/sorcerer-mickey-mouse-plush-duck-ornament-fantasia-436011390739.html
+- stitch with snowman figural glass ornament by christopher radko — https://www.disneystore.com/stitch-with-snowman-figural-glass-ornament-by-christopher-radko-026301953791.html
+- tinker bell t shirt for women by madhappy peter pan — https://www.disneystore.com/tinker-bell-t-shirt-for-women-by-madhappy-peter-pan-5106108331459M.html
+- walt disney world pullover sweatshirt for women chocolate — https://www.disneystore.com/walt-disney-world-pullover-sweatshirt-for-women-chocolate-5102057431242M.html
+- winnie the pooh plush halloween wristlet bag exclusive — https://www.disneystore.com/winnie-the-pooh-plush-halloween-wristlet-bag-exclusive-442051282330.html
+- zootopia carrot recorder pen — https://www.disneystore.com/zootopia-carrot-recorder-pen-417149315610.html
+
+## Price changes (New Arrivals items) (5)
+- Winnie the Pooh Holiday Baseball Cap for Adults: $32.99 → $19.79 — https://www.disneystore.com/winnie-the-pooh-holiday-baseball-cap-for-adults-445002003626.html
+- Winnie the Pooh 1/4 Snap Fleece Jacket for Adults: $41.99 → $48.99 — https://www.disneystore.com/winnie-the-pooh-14-snap-fleece-jacket-for-adults-5202056301499M.html
+- Mickey and Minnie Mouse ''Merry & Sweet'' Pullover Sweatshirt for Women: $29.99 → $35.99 — https://www.disneystore.com/mickey-and-minnie-mouse-merry-sweet-pullover-sweatshirt-for-women-5102057431560M.html
+- Mickey Mouse Christmas Stocking – Personalized: $24.49 → $20.99 — https://www.disneystore.com/mickey-mouse-christmas-stocking-personalized-434081327143.html
+- Minnie Mouse Christmas Stocking – Personalized: $24.49 → $20.99 — https://www.disneystore.com/minnie-mouse-christmas-stocking-personalized-434081327228.html
+
+## Stock changes (New Arrivals items) (0)
+- none
+
+## Rotated off the New Arrivals page (11)
+- The Muppets Charm Bracelet by BaubleBar — https://www.disneystore.com/the-muppets-charm-bracelet-by-baublebar-443002397745.html
+- Walt Disney, the Dreamer Journal – Disney Parks — https://www.disneystore.com/walt-disney-the-dreamer-journal-disney-parks-435391326314.html
+- Mickey Mouse and Friends Beanie for Kids – Disneyland — https://www.disneystore.com/mickey-mouse-and-friends-beanie-for-kids-disneyland-445071152638.html
+- Walt Disney, the Dreamer Zip Hoodie for Adults – Walt Disney World — https://www.disneystore.com/walt-disney-the-dreamer-zip-hoodie-for-adults-walt-disney-world-5201107691267M.html
+- Minnie Mouse Sparkle Ear Headband for Adults – Black Cherry — https://www.disneystore.com/minnie-mouse-sparkle-ear-headband-for-adults-black-cherry-445031209587.html
+- Mickey Mouse Icon Baseball Cap for Adults – Walt Disney World – Maroon — https://www.disneystore.com/mickey-mouse-icon-baseball-cap-for-adults-walt-disney-world-maroon-445001151564.html
+- Star Wars ''Troopin' Through the Snow'' Mad Beauty Bath Set — https://www.disneystore.com/star-wars-troopin-through-the-snow-mad-beauty-bath-set-442002380993.html
+- Star Wars ''Troopin' Through the Snow'' Mad Beauty 24 Days Cosmetic Advent Calendar – Bath and Body Edition — https://www.disneystore.com/star-wars-troopin-through-the-snow-mad-beauty-24-days-cosmetic-advent-calendar-bath-and-body-edition-442002380818.html
+- 332nd Battalion Clone Trooper Talking Action Figure – 10 1/2'' – Star Wars Power Force — https://www.disneystore.com/332nd-battalion-clone-trooper-talking-action-figure-10-12-star-wars-power-force-417131507320.html
+- Death Star Ear Headband for Adults – Star Wars — https://www.disneystore.com/death-star-ear-headband-for-adults-star-wars-445031209662.html
+- Walt Disney World Attractions Necklace by Girls Crew — https://www.disneystore.com/walt-disney-world-attractions-necklace-by-girls-crew-443000220229.html
+
+## Removed from the catalog sitemap (54)
 - beauty and the beast pullover sweatshirt for women disney parks — https://www.disneystore.com/beauty-and-the-beast-pullover-sweatshirt-for-women-disney-parks-5102057431559M.html
 - beauty and the beast stem glass exclusive — https://www.disneystore.com/beauty-and-the-beast-stem-glass-exclusive-433112004954.html
-- daisy duck windbreaker jacket for adults — https://www.disneystore.com/daisy-duck-windbreaker-jacket-for-adults-5202107691112M.html
+- cars mega figurine set — https://www.disneystore.com/cars-mega-figurine-set-417130479611.html
+- chip n dale pullover hoodie for adults — https://www.disneystore.com/chip-n-dale-pullover-hoodie-for-adults-5201106031224M.html
 - disney cats and dogs halloween sleep set for women exclusive — https://www.disneystore.com/disney-cats-and-dogs-halloween-sleep-set-for-women-exclusive-5104056301237M.html
 - disney cats and dogs halloween t shirt for women exclusive — https://www.disneystore.com/disney-cats-and-dogs-halloween-t-shirt-for-women-exclusive-5106056301235M.html
+- disney hooded rain jacket for women black cherry — https://www.disneystore.com/disney-hooded-rain-jacket-for-women-black-cherry-5103108221396M.html
+- disney mini mix its series 1 mystery pin blind pack 2 pc. disney parks — https://www.disneystore.com/disney-mini-mix-its-series-1-mystery-pin-blind-pack-2-pc.-disney-parks-400992075459.html
 - disney princess lifes a fairytale robe for kids — https://www.disneystore.com/disney-princess-lifes-a-fairytale-robe-for-kids-5005057391206M.html
 - disney princess once upon a story tea set — https://www.disneystore.com/disney-princess-once-upon-a-story-tea-set-417140741555.html
+- disneyland 70th anniversary long sleeve top for women — https://www.disneystore.com/disneyland-70th-anniversary-long-sleeve-top-for-women-5106107690990M.html
 - doctor doom glow in the dark spirit jersey for adults avengers doomsday — https://www.disneystore.com/doctor-doom-glow-in-the-dark-spirit-jersey-for-adults-avengers-doomsday-5108058381570M.html
+- donald duck icon charm by pandora disney parks — https://www.disneystore.com/donald-duck-icon-charm-by-pandora-disney-parks-443050268097.html
 - donald duck plush 20 disney store japan — https://www.disneystore.com/donald-duck-plush-20-disney-store-japan-415161062215.html
 - eeyore animation mug winnie the pooh — https://www.disneystore.com/eeyore-animation-mug-winnie-the-pooh-433110020574.html
 - eeyore classic plush winnie the pooh 9 12 disney store japan — https://www.disneystore.com/eeyore-classic-plush-winnie-the-pooh-9-12-disney-store-japan-415162002715.html
+- evil queen athletic dress with hood for women by her universe snow white and the seven dwarfs — https://www.disneystore.com/evil-queen-athletic-dress-with-hood-for-women-by-her-universe-snow-white-and-the-seven-dwarfs-5101057751327M.html
 - figment light up ear hat ornament epcot — https://www.disneystore.com/figment-light-up-ear-hat-ornament-epcot-436019136018.html
 - hamm bank with sounds toy story — https://www.disneystore.com/hamm-bank-with-sounds-toy-story-417131505265.html
 - jack skellington tie dye spirit jersey for adults the nightmare before christmas — https://www.disneystore.com/jack-skellington-tie-dye-spirit-jersey-for-adults-the-nightmare-before-christmas-5108058381221M.html
+- maleficent athletic dress for women by her universe sleeping beauty — https://www.disneystore.com/maleficent-athletic-dress-for-women-by-her-universe-sleeping-beauty-5101057751324M.html
 - maleficent clogs for adults by crocs sleeping beauty — https://www.disneystore.com/maleficent-clogs-for-adults-by-crocs-sleeping-beauty-4202105851118M.html
 - mickey mouse and the skeleton dance 14 zip pullover spirit jersey for adults exclusive — https://www.disneystore.com/mickey-mouse-and-the-skeleton-dance-14-zip-pullover-spirit-jersey-for-adults-exclusive-5108058381418M.html
 - mickey mouse cutie ghost pullover sweatshirt for women — https://www.disneystore.com/mickey-mouse-cutie-ghost-pullover-sweatshirt-for-women-5102057431354M.html
@@ -36,130 +103,30 @@ New Arrivals grid: 416 items scanned (site says 416) · Featured/Coming Soon pag
 - mickey mouse ear faux shearling bucket hat for adults black cherry — https://www.disneystore.com/mickey-mouse-ear-faux-shearling-bucket-hat-for-adults-black-cherry-445051153051.html
 - mickey mouse ear hat ghost halloween pullover sweatshirt for adults — https://www.disneystore.com/mickey-mouse-ear-hat-ghost-halloween-pullover-sweatshirt-for-adults-5201056301161M.html
 - mickey mouse gingerbread cookie beanie for adults — https://www.disneystore.com/mickey-mouse-gingerbread-cookie-beanie-for-adults-445051152306.html
+- mickey mouse icon athletic skort for women pink — https://www.disneystore.com/mickey-mouse-icon-athletic-skort-for-women-pink-5100107691293M.html
 - mickey mouse icon knit lounge pants for women black cherry — https://www.disneystore.com/mickey-mouse-icon-knit-lounge-pants-for-women-black-cherry-5104057391251M.html
-- mickey mouse icon tote bag — https://www.disneystore.com/mickey-mouse-icon-tote-bag-442030693539.html
-- mickey mouse icon wreath holiday faux shearling jacket for women — https://www.disneystore.com/mickey-mouse-icon-wreath-holiday-faux-shearling-jacket-for-women-5103106031412M.html
-- mickey mouse icon wreath holiday sleep set for women — https://www.disneystore.com/mickey-mouse-icon-wreath-holiday-sleep-set-for-women-5104107671411M.html
+- mickey mouse icon puffer vest for adults — https://www.disneystore.com/mickey-mouse-icon-puffer-vest-for-adults-5202107691236M.html
 - mickey mouse plaid loungefly mini backpack bag charm — https://www.disneystore.com/mickey-mouse-plaid-loungefly-mini-backpack-bag-charm-442051474070.html
+- mickey mouse the disney store magnet — https://www.disneystore.com/mickey-mouse-the-disney-store-magnet-463521114524.html
+- mickey mouse watch by bulova clock cleaners — https://www.disneystore.com/mickey-mouse-watch-by-bulova-clock-cleaners-042429608405.html
 - minnie mouse gingerbread house ear headband for adults by baublebar — https://www.disneystore.com/minnie-mouse-gingerbread-house-ear-headband-for-adults-by-baublebar-445032022024.html
+- minnie mouse icon charm by pandora disney parks — https://www.disneystore.com/minnie-mouse-icon-charm-by-pandora-disney-parks-443057972935.html
 - minnie mouse polka dot robe for kids — https://www.disneystore.com/minnie-mouse-polka-dot-robe-for-kids-5005057391154M.html
+- minnie mouse shell pearl earrings by crislu — https://www.disneystore.com/minnie-mouse-shell-pearl-earrings-by-crislu-400959019427.html
+- minnie mouse sparkle ear headband for adults black cherry — https://www.disneystore.com/minnie-mouse-sparkle-ear-headband-for-adults-black-cherry-445031209587.html
 - minnie mouse statue of liberty tote bag for adults new york city — https://www.disneystore.com/minnie-mouse-statue-of-liberty-tote-bag-for-adults-new-york-city-442030693386.html
-- moana ear headband for adults moana 2 — https://www.disneystore.com/moana-ear-headband-for-adults-moana-2-445031994575.html
+- mister fantastic twill jacket for adults avengers doomsday — https://www.disneystore.com/mister-fantastic-twill-jacket-for-adults-avengers-doomsday-5500057390564M.html
+- muppet treasure island 30th anniversary pullover sweatshirt for adults by cakeworthy — https://www.disneystore.com/muppet-treasure-island-30th-anniversary-pullover-sweatshirt-for-adults-by-cakeworthy-5102058181453M.html
 - piglet summertime plush winnie the pooh 8 disney store japan — https://www.disneystore.com/piglet-summertime-plush-winnie-the-pooh-8-disney-store-japan-415160476310.html
-- santa minnie mouse holiday knit cardigan for kids — https://www.disneystore.com/santa-minnie-mouse-holiday-knit-cardigan-for-kids-5004108221230M.html
 - scrump summertime plush lilo stitch 5 12 disney store japan — https://www.disneystore.com/scrump-summertime-plush-lilo-stitch-5-12-disney-store-japan-415160476648.html
 - stitch as super hero urupocha chan plush lilo stitch mini 4 34 disney store japan — https://www.disneystore.com/stitch-as-super-hero-urupocha-chan-plush-lilo-stitch-mini-4-34-disney-store-japan-415160533242.html
 - stitch halloween plush lilo stitch 13 34 — https://www.disneystore.com/stitch-halloween-plush-lilo-stitch-13-34-415130688842.html
 - stitch in pajamas urupocha chan plush lilo stitch mini 4 34 disney store japan — https://www.disneystore.com/stitch-in-pajamas-urupocha-chan-plush-lilo-stitch-mini-4-34-disney-store-japan-415160533167.html
 - super hero stitch plush keychain bag charm stitch 626 day 2026 lilo stitch — https://www.disneystore.com/super-hero-stitch-plush-keychain-bag-charm-stitch-626-day-2026-lilo-stitch-463510531189.html
-- tigger classic plush winnie the pooh 10 disney store japan — https://www.disneystore.com/tigger-classic-plush-winnie-the-pooh-10-disney-store-japan-415162002630.html
-- tinker bell varsity jacket for adults by stoney clove lane disneyland 70th anniversary — https://www.disneystore.com/tinker-bell-varsity-jacket-for-adults-by-stoney-clove-lane-disneyland-70th-anniversary-5103057431078M.html
-- winnie the pooh costume shoes for baby — https://www.disneystore.com/winnie-the-pooh-costume-shoes-for-baby-2400107670841M.html
+- the walt disney film archives the animated movies 19211968 book 40th ed. — https://www.disneystore.com/the-walt-disney-film-archives-the-animated-movies-19211968-book-40th-ed.-477413560924.html
+- walt disney and mickey mouse at sleeping beauty castle figure disneyland 70th anniversary — https://www.disneystore.com/walt-disney-and-mickey-mouse-at-sleeping-beauty-castle-figure-disneyland-70th-anniversary-436009131719.html
 - winnie the pooh summertime plush 10 disney store japan — https://www.disneystore.com/winnie-the-pooh-summertime-plush-10-disney-store-japan-415160476235.html
-
-## Price changes (New Arrivals items) (7)
-- Woody Ear Headband for Adults – Toy Story: $31.19 → $38.99 — https://www.disneystore.com/woody-ear-headband-for-adults-toy-story-445031843767.html
-- Mickey and Minnie Mouse ''Merry & Sweet'' Pullover Sweatshirt for Women: $53.99 → $29.99 — https://www.disneystore.com/mickey-and-minnie-mouse-merry-sweet-pullover-sweatshirt-for-women-5102057431560M.html
-- Winnie the Pooh and Pals Pullover Sweatshirt for Women: $59.99 → $47.99 — https://www.disneystore.com/winnie-the-pooh-and-pals-pullover-sweatshirt-for-women-5102056301584M.html
-- Winnie the Pooh Holiday Sweater for Women: $79.99 → $63.99 — https://www.disneystore.com/winnie-the-pooh-holiday-sweater-for-women-5103056301583M.html
-- Winnie the Pooh 1/4 Snap Fleece Jacket for Adults: $69.99 → $41.99 — https://www.disneystore.com/winnie-the-pooh-14-snap-fleece-jacket-for-adults-5202056301499M.html
-- Minnie Mouse Christmas Stocking – Personalized: $20.99 → $24.49 — https://www.disneystore.com/minnie-mouse-christmas-stocking-personalized-434081327228.html
-- Mickey Mouse Christmas Stocking – Personalized: $20.99 → $24.49 — https://www.disneystore.com/mickey-mouse-christmas-stocking-personalized-434081327143.html
-
-## Stock changes (New Arrivals items) (2)
-- Rizzo the Rat Ear Headband for Adults by BaubleBar – The Muppet Christmas Carol: online - backorder → online - in_stock — https://www.disneystore.com/rizzo-the-rat-ear-headband-for-adults-by-baublebar-the-muppet-christmas-carol-445032374482.html
-- Gonzo the Great Headband for Adults by BaubleBar – The Muppet Christmas Carol: online - backorder → online - in_stock — https://www.disneystore.com/gonzo-the-great-headband-for-adults-by-baublebar-the-muppet-christmas-carol-445032374307.html
-
-## Rotated off the New Arrivals page (63)
-- Disney Hooded Rain Jacket for Women – Black Cherry — https://www.disneystore.com/disney-hooded-rain-jacket-for-women-black-cherry-5103108221396M.html
-- Mickey Mouse Sweaters Stainless Steel 33 oz. Tumbler with Straw — https://www.disneystore.com/mickey-mouse-sweaters-stainless-steel-33-oz.-tumbler-with-straw-433111352872.html
-- Cinderella Costume Nightgown for Girls — https://www.disneystore.com/cinderella-costume-nightgown-for-girls-5005057391245M.html
-- Snow White Costume Nightgown for Girls — https://www.disneystore.com/snow-white-costume-nightgown-for-girls-5005057391246M.html
-- Fantasyland Castle Flatware Set — https://www.disneystore.com/fantasyland-castle-flatware-set-433120223606.html
-- Rapunzel Costume Nightgown for Girls – Tangled — https://www.disneystore.com/rapunzel-costume-nightgown-for-girls-tangled-5005057391247M.html
-- Disney Princess Cakes Stainless Steel 33 oz. Tumbler with Straw — https://www.disneystore.com/disney-princess-cakes-stainless-steel-33-oz.-tumbler-with-straw-433111352957.html
-- Disney Parks Ducks 27 oz. Stainless Steel Water Bottle with Built-In Straw — https://www.disneystore.com/disney-parks-ducks-27-oz.-stainless-steel-water-bottle-with-built-in-straw-433111353039.html
-- Mickey and Minnie Mouse Holiday Boxer Shorts for Women — https://www.disneystore.com/mickey-and-minnie-mouse-holiday-boxer-shorts-for-women-5100056301514M.html
-- Mickey and Minnie Mouse Icon Holiday Sleep Set for Women — https://www.disneystore.com/mickey-and-minnie-mouse-icon-holiday-sleep-set-for-women-5104056301511M.html
-- Mickey and Minnie Mouse '''Tis the Season'' Pullover Sweatshirt for Women — https://www.disneystore.com/mickey-and-minnie-mouse-tis-the-season-pullover-sweatshirt-for-women-5102056301515M.html
-- Mickey and Minnie Mouse '''Tis the Season'' T-Shirt for Women — https://www.disneystore.com/mickey-and-minnie-mouse-tis-the-season-t-shirt-for-women-5106056301516M.html
-- Mickey and Minnie Mouse ''Hot Chocolate Season'' T-Shirt for Women — https://www.disneystore.com/mickey-and-minnie-mouse-hot-chocolate-season-t-shirt-for-women-5106056301513M.html
-- Beast Beanie for Adults by Cakeworthy – Beauty and the Beast — https://www.disneystore.com/beast-beanie-for-adults-by-cakeworthy-beauty-and-the-beast-445042198757.html
-- Marie Hooded Zip Fleece Jacket for Kids – The Aristocats — https://www.disneystore.com/marie-hooded-zip-fleece-jacket-for-kids-the-aristocats-5003047471312M.html
-- Disney Princess Zip Fleece Jacket for Kids — https://www.disneystore.com/disney-princess-zip-fleece-jacket-for-kids-5003047471314M.html
-- Star Wars 1/4 Zip Fleece Jacket for Kids — https://www.disneystore.com/star-wars-14-zip-fleece-jacket-for-kids-2402047471066M.html
-- Frozen Hooded Zip Fleece Jacket for Girls — https://www.disneystore.com/frozen-hooded-zip-fleece-jacket-for-girls-5003047471313M.html
-- Stitch Back to Front Hooded Zip Fleece Jacket for Kids – Lilo & Stitch — https://www.disneystore.com/stitch-back-to-front-hooded-zip-fleece-jacket-for-kids-lilo-stitch-2402047471065M.html
-- Mouseketeer Ear Hat Faux Suede Jacket for Women — https://www.disneystore.com/mouseketeer-ear-hat-faux-suede-jacket-for-women-5103058381577M.html
-- Minnie Mouse Icon Cherry Quilted Zip Jacket for Women — https://www.disneystore.com/minnie-mouse-icon-cherry-quilted-zip-jacket-for-women-5103058381574M.html
-- Chip 'n Dale Hooded Denim Zip Jacket for Women — https://www.disneystore.com/chip-n-dale-hooded-denim-zip-jacket-for-women-5103058381576M.html
-- Mickey Mouse Icon Denim Zip Jacket for Women — https://www.disneystore.com/mickey-mouse-icon-denim-zip-jacket-for-women-5103058381575M.html
-- Mickey Mouse Ear Hat Gold Bolo Bracelet by Kendra Scott — https://www.disneystore.com/mickey-mouse-ear-hat-gold-bolo-bracelet-by-kendra-scott-196088052977.html
-- Mickey Mouse Ear Hat Gold Short Pendant Necklace by Kendra Scott — https://www.disneystore.com/mickey-mouse-ear-hat-gold-short-pendant-necklace-by-kendra-scott-196088052984.html
-- Winnie the Pooh 17 oz. Tumbler with Straw — https://www.disneystore.com/winnie-the-pooh-17-oz.-tumbler-with-straw-433111355354.html
-- Mickey Mouse and Friends 20 oz. Tumbler with Straw — https://www.disneystore.com/mickey-mouse-and-friends-20-oz.-tumbler-with-straw-433111354937.html
-- Disney Princess 17 oz. Tumbler with Straw — https://www.disneystore.com/disney-princess-17-oz.-tumbler-with-straw-433111355439.html
-- Mickey Mouse 37 oz. Water Bottle — https://www.disneystore.com/mickey-mouse-37-oz.-water-bottle-433111355507.html
-- Max as Powerline 37 oz. Water Bottle – A Goofy Movie — https://www.disneystore.com/max-as-powerline-37-oz.-water-bottle-a-goofy-movie-433111355767.html
-- Tinker Bell 20 oz. Tumbler with Straw – Peter Pan — https://www.disneystore.com/tinker-bell-20-oz.-tumbler-with-straw-peter-pan-433111355194.html
-- Stitch 20 oz. Tumbler with Straw – Lilo & Stitch — https://www.disneystore.com/stitch-20-oz.-tumbler-with-straw-lilo-stitch-433111355019.html
-- Minnie Mouse Bows 17 oz. Tumbler with Straw — https://www.disneystore.com/minnie-mouse-bows-17-oz.-tumbler-with-straw-433111355279.html
-- Star Wars 20 oz. Water Bottle — https://www.disneystore.com/star-wars-20-oz.-water-bottle-433111355682.html
-- Santa Mickey Mouse ''Holiday Magic'' Microfleece Spirit Jersey® for Adults — https://www.disneystore.com/santa-mickey-mouse-holiday-magic-microfleece-spirit-jersey-for-adults-5108058381549M.html
-- Disneyland Stainless Steel 30 oz. Tumbler with Straw – Pink — https://www.disneystore.com/disneyland-stainless-steel-30-oz.-tumbler-with-straw-pink-433111353459.html
-- Walt Disney World Stainless Steel 30 oz. Tumbler with Straw – Black Cherry — https://www.disneystore.com/walt-disney-world-stainless-steel-30-oz.-tumbler-with-straw-black-cherry-433111353114.html
-- Walt Disney World Stainless Steel 30 oz. Tumbler with Straw – Taupe — https://www.disneystore.com/walt-disney-world-stainless-steel-30-oz.-tumbler-with-straw-taupe-433111353299.html
-- Fantasyland Castle Serving Set — https://www.disneystore.com/fantasyland-castle-serving-set-433120223781.html
-- Buzz Lightyear and Beyond Disney Parks Mystery Figure – 5'' – Toy Story — https://www.disneystore.com/buzz-lightyear-and-beyond-disney-parks-mystery-figure-5-toy-story-417131628858.html
-- Mickey Mouse Icon Balloons 27 oz. Stainless Steel Water Bottle with Built-In Straw – Disneyland — https://www.disneystore.com/mickey-mouse-icon-balloons-27-oz.-stainless-steel-water-bottle-with-built-in-straw-disneyland-433111353374.html
-- Minnie Mouse ''Winter Vibes'' Holiday Ear Headband for Adults by BaubleBar — https://www.disneystore.com/minnie-mouse-winter-vibes-holiday-ear-headband-for-adults-by-baublebar-445032021942.html
-- Star Wars ''Best Mom in the Galaxy'' Aurebesh Personalized Mother's Day Family Trip – Customized — https://www.disneystore.com/star-wars-best-mom-in-the-galaxy-aurebesh-personalized-mothers-day-family-trip-customized-700000078SSCG.html
-- Star Wars ''It's My Birthday'' Aurebesh Personalized Party Matching T-Shirt – Customized — https://www.disneystore.com/star-wars-its-my-birthday-aurebesh-personalized-party-matching-t-shirt-customized-700000025SSCG.html
-- Star Wars ''Birthday Crew'' Aurebesh Personalized Party Matching T-Shirt – Customized — https://www.disneystore.com/star-wars-birthday-crew-aurebesh-personalized-party-matching-t-shirt-customized-700000024SSCG.html
-- Star Wars ''Best Dad in the Galaxy'' Aurebesh Personalized Father's Day Family Trip T-Shirt – Customize — https://www.disneystore.com/star-wars-best-dad-in-the-galaxy-aurebesh-personalized-fathers-day-family-trip-t-shirt-customize-700000090SSCG.html
-- Mickey & Minnie Disney Cruise Vacation 2027 T-Shirt – Customized — https://www.disneystore.com/mickey-minnie-disney-cruise-vacation-2027-t-shirt-customized-700000342SSCG.html
-- Mickey Mouse Disney 2027 Family Trip Fireworks Icon T-Shirt – Customized — https://www.disneystore.com/mickey-mouse-disney-2027-family-trip-fireworks-icon-t-shirt-customized-700000339SSCG.html
-- Star Wars Hyperspace Logo Aurebesh Personalized Group Trip Matching T-Shirt – Customized — https://www.disneystore.com/star-wars-hyperspace-logo-aurebesh-personalized-group-trip-matching-t-shirt-customized-700000337SSCG.html
-- Mickey & Friends Disney Family Trip 2027 Fireworks Icon T-Shirt – Customized — https://www.disneystore.com/mickey-friends-disney-family-trip-2027-fireworks-icon-t-shirt-customized-700000338SSCG.html
-- Mickey Mouse Family Trip 2027 Line Drawing T-Shirt – Customized — https://www.disneystore.com/mickey-mouse-family-trip-2027-line-drawing-t-shirt-customized-700000340KTCG.html
-- Minnie Mouse Family Trip 2027 Line Drawing T-Shirt – Customized — https://www.disneystore.com/minnie-mouse-family-trip-2027-line-drawing-t-shirt-customized-700000341SSCG.html
-- Mickey & Friends Classic Disney Characters Family Trip T-Shirt – Customized — https://www.disneystore.com/mickey-friends-classic-disney-characters-family-trip-t-shirt-customized-700000344KTCG.html
-- Disney Family Trip Tinker Bell Script Logo Matching Vacation T-Shirt – Customized — https://www.disneystore.com/disney-family-trip-tinker-bell-script-logo-matching-vacation-t-shirt-customized-700000345SSCG.html
-- Marvel Family Trip Avengers Logo Matching Vacation T-Shirt – Customized — https://www.disneystore.com/marvel-family-trip-avengers-logo-matching-vacation-t-shirt-customized-700000348KTCG.html
-- Cars Family Trip Matching Vacation T-Shirt – Customized — https://www.disneystore.com/cars-family-trip-matching-vacation-t-shirt-customized-700000347SSCG.html
-- Star Wars Best Family Trip in the Galaxy Aurebesh Personalized Matching Vacation T-Shirt – Customized — https://www.disneystore.com/star-wars-best-family-trip-in-the-galaxy-aurebesh-personalized-matching-vacation-t-shirt-customized-700000335KTCG.html
-- Disney Princess Family Trip Matching Vacation T-Shirt – Customized — https://www.disneystore.com/disney-princess-family-trip-matching-vacation-t-shirt-customized-700000346KTCG.html
-- Star Wars Classic Characters Aurebesh Personalized Group Trip Matching T-Shirt – Customized — https://www.disneystore.com/star-wars-classic-characters-aurebesh-personalized-group-trip-matching-t-shirt-customized-700000336SSCG.html
-- Disney Vacation Princess Letters Script Logo Matching T-Shirt – Customized — https://www.disneystore.com/disney-vacation-princess-letters-script-logo-matching-t-shirt-customized-700000343SSCG.html
-- Star Wars Phase II Clone Trooper Premium Electronic Helmet by Hasbro – Star Wars: The Black Series — https://www.disneystore.com/star-wars-phase-ii-clone-trooper-premium-electronic-helmet-by-hasbro-star-wars-the-black-series-418141544299.html
-- Imperial Death Trooper Premium Electronic Helmet by Hasbro – Star Wars: The Black Series — https://www.disneystore.com/imperial-death-trooper-premium-electronic-helmet-by-hasbro-star-wars-the-black-series-418141544039.html
-- Shoretrooper Premium Electronic Helmet by Hasbro – Star Wars: The Black Series — https://www.disneystore.com/shoretrooper-premium-electronic-helmet-by-hasbro-star-wars-the-black-series-418141543957.html
-
-## Removed from the catalog sitemap (26)
-- beauty and the beast bowl exclusive — https://www.disneystore.com/beauty-and-the-beast-bowl-exclusive-433102005039.html
-- cinderella deluxe costume for adults by disguise — https://www.disneystore.com/cinderella-deluxe-costume-for-adults-by-disguise-5500055630555M.html
-- disney pin trading premium insert sheet large — https://www.disneystore.com/disney-pin-trading-premium-insert-sheet-large-438051012145.html
-- disney pin trading premium insert sheet medium — https://www.disneystore.com/disney-pin-trading-premium-insert-sheet-medium-438051011728.html
-- disney villains fashion t shirt for adults — https://www.disneystore.com/disney-villains-fashion-t-shirt-for-adults-5205059161175M.html
-- donald duck striped t shirt for adults by our universe — https://www.disneystore.com/donald-duck-striped-t-shirt-for-adults-by-our-universe-5205057751063M.html
-- eeyore as bee urupocha chan plush winnie the pooh mini 4 disney store japan — https://www.disneystore.com/eeyore-as-bee-urupocha-chan-plush-winnie-the-pooh-mini-4-disney-store-japan-415160493225.html
-- lightning mcqueen dress for women cars — https://www.disneystore.com/lightning-mcqueen-dress-for-women-cars-5101057391139M.html
-- mickey mouse big face canvas tote — https://www.disneystore.com/mickey-mouse-big-face-canvas-tote-442033815440.html
-- mickey mouse cutie ghost baseball jersey for adults — https://www.disneystore.com/mickey-mouse-cutie-ghost-baseball-jersey-for-adults-5205057431205M.html
-- mickey mouse ear hat gold bolo bracelet by kendra scott — https://www.disneystore.com/mickey-mouse-ear-hat-gold-bolo-bracelet-by-kendra-scott-196088052977.html
-- mickey mouse icon athletic t shirt for men — https://www.disneystore.com/mickey-mouse-icon-athletic-t-shirt-for-men-5205107691170M.html
-- mickey mouse icon button down shirt for adults by her universe   exclusive — https://www.disneystore.com/mickey-mouse-icon-button-down-shirt-for-adults-by-her-universe---exclusive-5107057751164M.html
-- mickey mouse icon holiday tote walt disney world — https://www.disneystore.com/mickey-mouse-icon-holiday-tote-walt-disney-world-442031755496.html
-- mickey mouse icon ring by crislu — https://www.disneystore.com/mickey-mouse-icon-ring-by-crislu-7002057014153M.html
-- mickey mouse icon wreath allover print lounge pants for women — https://www.disneystore.com/mickey-mouse-icon-wreath-allover-print-lounge-pants-for-women-5104057391383M.html
-- mickey mouse icon wreath happy holidays spirit jersey for adults — https://www.disneystore.com/mickey-mouse-icon-wreath-happy-holidays-spirit-jersey-for-adults-5108058381410M.html
-- mickey mouse plaid performance dri fit polo shirt for men by nike — https://www.disneystore.com/mickey-mouse-plaid-performance-dri-fit-polo-shirt-for-men-by-nike-5205107751003M.html
-- mickey mouse pullover sweatshirt for women ruby — https://www.disneystore.com/mickey-mouse-pullover-sweatshirt-for-women-ruby-5102107691246M.html
-- poster art of the disney parks book — https://www.disneystore.com/poster-art-of-the-disney-parks-book-477414593754.html
-- stitch crashes disney book — https://www.disneystore.com/stitch-crashes-disney-book-477415373034.html
-- the mandalorian and grogu squishmallows plush set star wars exclusive — https://www.disneystore.com/the-mandalorian-and-grogu-squishmallows-plush-set-star-wars-exclusive-415160274015.html
-- walt disney world holiday pullover sweatshirt for adults — https://www.disneystore.com/walt-disney-world-holiday-pullover-sweatshirt-for-adults-5102057431448M.html
-- why 1111 answers to everything book national geographic — https://www.disneystore.com/why-1111-answers-to-everything-book-national-geographic-477415651323.html
-- winnie the pooh and pals halloween pullover sweatshirt for women exclusive — https://www.disneystore.com/winnie-the-pooh-and-pals-halloween-pullover-sweatshirt-for-women-exclusive-5102056301375M.html
-- winnie the pooh urupocha chan plush mini 4 disney store japan — https://www.disneystore.com/winnie-the-pooh-urupocha-chan-plush-mini-4-disney-store-japan-415168607112.html
+- winnie the pooh winnie the boo halloween t shirt for women exclusive — https://www.disneystore.com/winnie-the-pooh-winnie-the-boo-halloween-t-shirt-for-women-exclusive-5106056301374M.html
+- winnie the pooh youre as sweet as hunny trinket box by precious moments — https://www.disneystore.com/winnie-the-pooh-youre-as-sweet-as-hunny-trinket-box-by-precious-moments-842181151726.html
+- woody costume for baby toy story — https://www.disneystore.com/woody-costume-for-baby-toy-story-5501040739040M.html
 
