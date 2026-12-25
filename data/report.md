@@ -1,7 +1,7 @@
-CHANGES: 0 new arrivals · 0 featured · 18 other catalog adds · 0 price · 0 stock
-# Disney Store watch — 2026-12-25T17:44:16.572Z
+CHANGES: 0 new arrivals · 0 featured · 0 other catalog adds · 0 price · 0 stock
+# Disney Store watch — 2026-12-25T23:58:32.001Z
 
-New Arrivals grid: 235 items scanned (site says 235) · Featured/Coming Soon page: 19 · Catalog sitemap: 4491 products
+New Arrivals grid: 235 items scanned (site says 235) · Featured/Coming Soon page: 19 · Catalog sitemap: 4456 products
 
 ## NEW on the New Arrivals page (0)
 - none
@@ -9,25 +9,8 @@ New Arrivals grid: 235 items scanned (site says 235) · Featured/Coming Soon pag
 ## New on the Featured / Coming Soon page (0)
 - none
 
-## New in the full catalog (not on New Arrivals) (18)
-- alice in wonderland 75th anniversary spirit jersey for adults — https://www.disneystore.com/alice-in-wonderland-75th-anniversary-spirit-jersey-for-adults-5108058381279M.html
-- avengers doomsday mega figure play set — https://www.disneystore.com/avengers-doomsday-mega-figure-play-set-417131505593.html
-- chip n dale pullover hoodie for adults — https://www.disneystore.com/chip-n-dale-pullover-hoodie-for-adults-5201106031224M.html
-- daisy duck urupocha chan plush mini 4 disney store japan — https://www.disneystore.com/daisy-duck-urupocha-chan-plush-mini-4-disney-store-japan-415168606795.html
-- darkwing duck plush duck ornament — https://www.disneystore.com/darkwing-duck-plush-duck-ornament-436011391156.html
-- disneyland logo holiday zip hoodie for adults navy — https://www.disneystore.com/disneyland-logo-holiday-zip-hoodie-for-adults-navy-5201057431296M.html
-- dumbo and timothy mouse ringer t shirt for adults dumbo 85th anniversary — https://www.disneystore.com/dumbo-and-timothy-mouse-ringer-t-shirt-for-adults-dumbo-85th-anniversary-5205107691227M.html
-- mandalorian super commando helmet for adults star wars galaxys edge — https://www.disneystore.com/mandalorian-super-commando-helmet-for-adults-star-wars-galaxys-edge-418140894012.html
-- mickey mouse velvet hip pack — https://www.disneystore.com/mickey-mouse-velvet-hip-pack-442031423586.html
-- mike wazowski and roz pin monsters inc. 25th anniversary limited release — https://www.disneystore.com/mike-wazowski-and-roz-pin-monsters-inc.-25th-anniversary-limited-release-438011337462.html
-- minnie mouse statue of liberty tote bag for adults new york city — https://www.disneystore.com/minnie-mouse-statue-of-liberty-tote-bag-for-adults-new-york-city-442030693386.html
-- the haunted mansion tote bag by stoney clover lane disneyland exclusive — https://www.disneystore.com/the-haunted-mansion-tote-bag-by-stoney-clover-lane-disneyland-exclusive-840516588964.html
-- the haunted mansion wallpaper lounge pants for adults — https://www.disneystore.com/the-haunted-mansion-wallpaper-lounge-pants-for-adults-5203107671125M.html
-- the haunted mansion wallpaper pajama set for women — https://www.disneystore.com/the-haunted-mansion-wallpaper-pajama-set-for-women-5104107671227M.html
-- toy story cast pin — https://www.disneystore.com/toy-story-cast-pin-438031336544.html
-- walt disney and mickey mouse partners t shirt for adults walt disney world — https://www.disneystore.com/walt-disney-and-mickey-mouse-partners-t-shirt-for-adults-walt-disney-world-5205107691263M.html
-- walt disney world logo holiday zip hoodie for adults navy — https://www.disneystore.com/walt-disney-world-logo-holiday-zip-hoodie-for-adults-navy-5201057431297M.html
-- winnie the pooh costume shoes for baby — https://www.disneystore.com/winnie-the-pooh-costume-shoes-for-baby-2400107670841M.html
+## New in the full catalog (not on New Arrivals) (0)
+- none
 
 ## Price changes (New Arrivals items) (0)
 - none
@@ -38,18 +21,40 @@ New Arrivals grid: 235 items scanned (site says 235) · Featured/Coming Soon pag
 ## Rotated off the New Arrivals page (0)
 - none
 
-## Removed from the catalog sitemap (13)
-- ariel singing doll the little mermaid 11 toys for tots donation item — https://www.disneystore.com/ariel-singing-doll-the-little-mermaid-11-toys-for-tots-donation-item-416122301121.html
-- big hero 6 figure set toys for tots donation item — https://www.disneystore.com/big-hero-6-figure-set-toys-for-tots-donation-item-417132301538.html
-- donald duck plush 7 toys for tots donation item — https://www.disneystore.com/donald-duck-plush-7-toys-for-tots-donation-item-415152300883.html
-- marvel keyboard fidget keychain bag charm — https://www.disneystore.com/marvel-keyboard-fidget-keychain-bag-charm-463511316822.html
-- mickey mouse icon knit lounge pants for women black cherry — https://www.disneystore.com/mickey-mouse-icon-knit-lounge-pants-for-women-black-cherry-5104057391251M.html
-- minnie mouse plush red mini bean bag 8 14 toys for tots donation item — https://www.disneystore.com/minnie-mouse-plush-red-mini-bean-bag-8-14-toys-for-tots-donation-item-415152300623.html
-- moana urupocha chan plush mini 4 34 disney store japan toys for tots donation item — https://www.disneystore.com/moana-urupocha-chan-plush-mini-4-34-disney-store-japan-toys-for-tots-donation-item-415162300705.html
-- rapunzel disney once upon a story mini doll playset tangled 5 toys for tots donation item — https://www.disneystore.com/rapunzel-disney-once-upon-a-story-mini-doll-playset-tangled-5-toys-for-tots-donation-item-416122301381.html
-- stitch plush lilo stitch medium 15 34 toys for tots donation item — https://www.disneystore.com/stitch-plush-lilo-stitch-medium-15-34-toys-for-tots-donation-item-415152300548.html
-- the mandalorian talking action figure 13 star wars the mandalorian toys for tots donation item — https://www.disneystore.com/the-mandalorian-talking-action-figure-13-star-wars-the-mandalorian-toys-for-tots-donation-item-417132301460.html
-- tiana plush doll the princess and the frog  14 12 toys for tots donation item — https://www.disneystore.com/tiana-plush-doll-the-princess-and-the-frog--14-12-toys-for-tots-donation-item-415162301047.html
-- tinker bell classic doll peter pan 10 toys for tots donation item — https://www.disneystore.com/tinker-bell-classic-doll-peter-pan-10-toys-for-tots-donation-item-416122301206.html
-- toy story 5 sheriff and space ranger badge set by mattel toys for tots donation item — https://www.disneystore.com/toy-story-5-sheriff-and-space-ranger-badge-set-by-mattel-toys-for-tots-donation-item-417142301610.html
+## Removed from the catalog sitemap (35)
+- avengers doomsday mega figure play set — https://www.disneystore.com/avengers-doomsday-mega-figure-play-set-417131505593.html
+- bluey and family pullover sweatshirt for women walt disney world — https://www.disneystore.com/bluey-and-family-pullover-sweatshirt-for-women-walt-disney-world-5102057431348M.html
+- bluey rubbish run game — https://www.disneystore.com/bluey-rubbish-run-game-630996916292.html
+- chip n dale plush clogs for adults by crocs — https://www.disneystore.com/chip-n-dale-plush-clogs-for-adults-by-crocs-4202105851198M.html
+- crait naboo and endor starbucks mug ornament set discovery series star wars — https://www.disneystore.com/crait-naboo-and-endor-starbucks-mug-ornament-set-discovery-series-star-wars-433130743040.html
+- daisy duck urupocha chan plush mini 4 disney store japan — https://www.disneystore.com/daisy-duck-urupocha-chan-plush-mini-4-disney-store-japan-415168606795.html
+- darkwing duck plush duck ornament — https://www.disneystore.com/darkwing-duck-plush-duck-ornament-436011391156.html
+- disneyland 70th anniversary pouch by stoney clover lane — https://www.disneystore.com/disneyland-70th-anniversary-pouch-by-stoney-clover-lane-840383299314.html
+- disneyland logo holiday zip hoodie for adults navy — https://www.disneystore.com/disneyland-logo-holiday-zip-hoodie-for-adults-navy-5201057431296M.html
+- disneyland logo knit beanie cap for adults — https://www.disneystore.com/disneyland-logo-knit-beanie-cap-for-adults-445051152979.html
+- donald duck baseball jersey for adults — https://www.disneystore.com/donald-duck-baseball-jersey-for-adults-5205107761150M.html
+- dumbo and timothy mouse ringer t shirt for adults dumbo 85th anniversary — https://www.disneystore.com/dumbo-and-timothy-mouse-ringer-t-shirt-for-adults-dumbo-85th-anniversary-5205107691227M.html
+- iron spider spider bot interactive remote control bot limited edition — https://www.disneystore.com/iron-spider-spider-bot-interactive-remote-control-bot-limited-edition-418140474412.html
+- jessie and daffodil plush toy story 5 15 — https://www.disneystore.com/jessie-and-daffodil-plush-toy-story-5-15-415160274350.html
+- look out for the little guy book — https://www.disneystore.com/look-out-for-the-little-guy-book-470021568542.html
+- maleficent as dragon football jersey for adults sleeping beauty — https://www.disneystore.com/maleficent-as-dragon-football-jersey-for-adults-sleeping-beauty-5205107761152M.html
+- mandalorian super commando helmet for adults star wars galaxys edge — https://www.disneystore.com/mandalorian-super-commando-helmet-for-adults-star-wars-galaxys-edge-418140894012.html
+- mickey mouse denim zip hoodie for adults — https://www.disneystore.com/mickey-mouse-denim-zip-hoodie-for-adults-5202108220650M.html
+- mickey mouse face t shirt for adults — https://www.disneystore.com/mickey-mouse-face-t-shirt-for-adults-5205106031117M.html
+- mickey mouse icon athletic zip hoodie for women — https://www.disneystore.com/mickey-mouse-icon-athletic-zip-hoodie-for-women-5102107691255M.html
+- mickey mouse icon button down shirt for adults by her universe   exclusive — https://www.disneystore.com/mickey-mouse-icon-button-down-shirt-for-adults-by-her-universe---exclusive-5107057751164M.html
+- mickey mouse icon tote bag — https://www.disneystore.com/mickey-mouse-icon-tote-bag-442030693539.html
+- mickey mouse plaid performance dri fit polo shirt for men by nike — https://www.disneystore.com/mickey-mouse-plaid-performance-dri-fit-polo-shirt-for-men-by-nike-5205107751003M.html
+- minnie mouse ear headband gold stud earrings by kendra scott — https://www.disneystore.com/minnie-mouse-ear-headband-gold-stud-earrings-by-kendra-scott-196088053080.html
+- roo costume for baby winnie the pooh — https://www.disneystore.com/roo-costume-for-baby-winnie-the-pooh-5501055500492M.html
+- star wars pullover hoodie for adults — https://www.disneystore.com/star-wars-pullover-hoodie-for-adults-5201107691259M.html
+- the haunted mansion tote bag by stoney clover lane disneyland exclusive — https://www.disneystore.com/the-haunted-mansion-tote-bag-by-stoney-clover-lane-disneyland-exclusive-840516588964.html
+- the haunted mansion wallpaper lounge pants for adults — https://www.disneystore.com/the-haunted-mansion-wallpaper-lounge-pants-for-adults-5203107671125M.html
+- the haunted mansion wallpaper pajama set for women — https://www.disneystore.com/the-haunted-mansion-wallpaper-pajama-set-for-women-5104107671227M.html
+- toy story cast pin — https://www.disneystore.com/toy-story-cast-pin-438031336544.html
+- walt disney the dreamer zip hoodie for adults walt disney world — https://www.disneystore.com/walt-disney-the-dreamer-zip-hoodie-for-adults-walt-disney-world-5201107691267M.html
+- walt disney world logo holiday zip hoodie for adults navy — https://www.disneystore.com/walt-disney-world-logo-holiday-zip-hoodie-for-adults-navy-5201057431297M.html
+- winnie the pooh cuddleez plush large 23 — https://www.disneystore.com/winnie-the-pooh-cuddleez-plush-large-23-415168201600.html
+- winnie the pooh giggle and wiggle plush 11 — https://www.disneystore.com/winnie-the-pooh-giggle-and-wiggle-plush-11-415160472503.html
+- x wing vs. tie advanced battle pack micro galaxy squadron star wars — https://www.disneystore.com/x-wing-vs.-tie-advanced-battle-pack-micro-galaxy-squadron-star-wars-417159080317.html
 
