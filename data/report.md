@@ -1,7 +1,7 @@
 CHANGES: 0 new arrivals · 0 featured · 2 other catalog adds · 0 price · 0 stock
-# Disney Store watch — 2026-12-26T20:52:25.849Z
+# Disney Store watch — 2026-12-27T02:32:59.145Z
 
-New Arrivals grid: 232 items scanned (site says 232) · Featured/Coming Soon page: 19 · Catalog sitemap: 4413 products
+New Arrivals grid: 232 items scanned (site says 232) · Featured/Coming Soon page: 19 · Catalog sitemap: 4400 products
 
 ## NEW on the New Arrivals page (0)
 - none
@@ -10,8 +10,8 @@ New Arrivals grid: 232 items scanned (site says 232) · Featured/Coming Soon pag
 - none
 
 ## New in the full catalog (not on New Arrivals) (2)
-- mickey mouse big face canvas tote — https://www.disneystore.com/mickey-mouse-big-face-canvas-tote-442033815440.html
-- minnie mouse gingerbread bag charm by stoney clover lane — https://www.disneystore.com/minnie-mouse-gingerbread-bag-charm-by-stoney-clover-lane-840516550145.html
+- eeyore as bee urupocha chan plush winnie the pooh mini 4 disney store japan — https://www.disneystore.com/eeyore-as-bee-urupocha-chan-plush-winnie-the-pooh-mini-4-disney-store-japan-415160493225.html
+- mickey mouse and friends collectible figure set mickey mouse clubhouse — https://www.disneystore.com/mickey-mouse-and-friends-collectible-figure-set-mickey-mouse-clubhouse-886144384417.html
 
 ## Price changes (New Arrivals items) (0)
 - none
@@ -19,24 +19,23 @@ New Arrivals grid: 232 items scanned (site says 232) · Featured/Coming Soon pag
 ## Stock changes (New Arrivals items) (0)
 - none
 
-## Rotated off the New Arrivals page (1)
-- Winnie the Pooh and Pals Pullover Sweatshirt for Women — https://www.disneystore.com/winnie-the-pooh-and-pals-pullover-sweatshirt-for-women-5102056301584M.html
+## Rotated off the New Arrivals page (0)
+- none
 
-## Removed from the catalog sitemap (16)
-- darth maul football jersey for adults star wars — https://www.disneystore.com/darth-maul-football-jersey-for-adults-star-wars-5205107761153M.html
-- disney princess fleece pajama set for girls — https://www.disneystore.com/disney-princess-fleece-pajama-set-for-girls-5005057391256M.html
-- jack skellington v neck pullover sweatshirt for women the nightmare before christmas — https://www.disneystore.com/jack-skellington-v-neck-pullover-sweatshirt-for-women-the-nightmare-before-christmas-5102047881222M.html
-- jasmine manga doll by mattel aladdin 9 — https://www.disneystore.com/jasmine-manga-doll-by-mattel-aladdin-9-194735391882.html
-- lilo deluxe costume for adults by disguise lilo stitch — https://www.disneystore.com/lilo-deluxe-costume-for-adults-by-disguise-lilo-stitch-5500055630541M.html
-- mickey mouse clogs for adults by crocs disneyland 70th anniversary — https://www.disneystore.com/mickey-mouse-clogs-for-adults-by-crocs-disneyland-70th-anniversary-4202105850597M.html
-- mickey mouse packable tote bag by beis — https://www.disneystore.com/mickey-mouse-packable-tote-bag-by-beis-810170994425.html
-- minnie mouse groom and go pet salon playset minnies bow toons — https://www.disneystore.com/minnie-mouse-groom-and-go-pet-salon-playset-minnies-bow-toons-886144893797.html
-- santa mickey and minnie mouse holiday one piece pajama for kids — https://www.disneystore.com/santa-mickey-and-minnie-mouse-holiday-one-piece-pajama-for-kids-2405057390848M.html
-- sarah sally slater light up figure the haunted mansion — https://www.disneystore.com/sarah-sally-slater-light-up-figure-the-haunted-mansion-436008611649.html
-- sorcerer mickey mouse hat pullover hoodie for adults fantasia — https://www.disneystore.com/sorcerer-mickey-mouse-hat-pullover-hoodie-for-adults-fantasia-5201106031102M.html
-- spider man rolling luggage — https://www.disneystore.com/spider-man-rolling-luggage-444051093572.html
-- steamboat willie baseball cap for adults walt disney world — https://www.disneystore.com/steamboat-willie-baseball-cap-for-adults-walt-disney-world-445001151809.html
-- winnie the pooh costume shoes for baby — https://www.disneystore.com/winnie-the-pooh-costume-shoes-for-baby-2400107670841M.html
-- winnie the pooh ho h oh bother holiday mug — https://www.disneystore.com/winnie-the-pooh-ho-h-oh-bother-holiday-mug-433111356269.html
-- winnie the pooh plush hair clip — https://www.disneystore.com/winnie-the-pooh-plush-hair-clip-442050477973.html
+## Removed from the catalog sitemap (15)
+- anna nightshirt for girls frozen — https://www.disneystore.com/anna-nightshirt-for-girls-frozen-5005057391073M.html
+- darth vader talking action figure 13 star wars — https://www.disneystore.com/darth-vader-talking-action-figure-13-star-wars-417133586828.html
+- disneyland christmas spirit jersey for adults — https://www.disneystore.com/disneyland-christmas-spirit-jersey-for-adults-5108058381417M.html
+- eeyore magnetic shoulder plush mystery figure winnie the pooh %C2%A0mini shanghai disney resort — https://www.disneystore.com/eeyore-magnetic-shoulder-plush-mystery-figure-winnie-the-pooh-%C2%A0mini-shanghai-disney-resort-415161227232.html
+- fantasyland castle merriest place bracelet by little words project — https://www.disneystore.com/fantasyland-castle-merriest-place-bracelet-by-little-words-project-4300107860691M.html
+- mickey and minnie mouse winter wishes holiday placemat — https://www.disneystore.com/mickey-and-minnie-mouse-winter-wishes-holiday-placemat-434111328478.html
+- mickey mouse and friends beanie for kids disneyland — https://www.disneystore.com/mickey-mouse-and-friends-beanie-for-kids-disneyland-445071152638.html
+- mickey mouse big face canvas tote — https://www.disneystore.com/mickey-mouse-big-face-canvas-tote-442033815440.html
+- minnie mouse gingerbread bag charm by stoney clover lane — https://www.disneystore.com/minnie-mouse-gingerbread-bag-charm-by-stoney-clover-lane-840516550145.html
+- minnie mouse light up pastel jack o lantern small — https://www.disneystore.com/minnie-mouse-light-up-pastel-jack-o-lantern-small-434080892116.html
+- peter pan mini figure — https://www.disneystore.com/peter-pan-mini-figure-436000867389.html
+- spaceship earth glass ornament epcot — https://www.disneystore.com/spaceship-earth-glass-ornament-epcot-436010869854.html
+- swashbucklin speedster disney racers — https://www.disneystore.com/swashbucklin-speedster-disney-racers-417151544947.html
+- toy story alien keychain — https://www.disneystore.com/toy-story-alien-keychain-463510091515.html
+- winnie the pooh and pals pullover sweatshirt for women — https://www.disneystore.com/winnie-the-pooh-and-pals-pullover-sweatshirt-for-women-5102056301584M.html
 
