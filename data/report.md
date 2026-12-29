@@ -1,95 +1,35 @@
-CHANGES: 0 new arrivals · 0 featured · 80 other catalog adds · 0 price · 0 stock
-# Disney Store watch — 2026-12-28T21:30:01.049Z
+CHANGES: 1 new arrivals · 0 featured · 20 other catalog adds · 0 price · 0 stock
+# Disney Store watch — 2026-12-29T04:39:14.303Z
 
-New Arrivals grid: 252 items scanned (site says 252) · Featured/Coming Soon page: 20 · Catalog sitemap: 4444 products
+New Arrivals grid: 253 items scanned (site says 253) · Featured/Coming Soon page: 20 · Catalog sitemap: 4451 products
 
-## NEW on the New Arrivals page (0)
-- none
+## NEW on the New Arrivals page (1)
+- Rizzo the Rat Ear Headband for Adults by BaubleBar – The Muppet Christmas Carol — $49.99 [:Low Stock] — Ear Hats & Headbands — online - in_stock — https://www.disneystore.com/rizzo-the-rat-ear-headband-for-adults-by-baublebar-the-muppet-christmas-carol-445032374482.html
 
 ## New on the Featured / Coming Soon page (0)
 - none
 
-## New in the full catalog (not on New Arrivals) (80)
-- anna deluxe swimsuit for girls frozen two piece — https://www.disneystore.com/anna-deluxe-swimsuit-for-girls-frozen-two-piece-5006057391264M.html
-- ariel deluxe swimsuit for girls the little mermaid three piece — https://www.disneystore.com/ariel-deluxe-swimsuit-for-girls-the-little-mermaid-three-piece-5006057391259M.html
-- ariel slides for kids the little mermaid — https://www.disneystore.com/ariel-slides-for-kids-the-little-mermaid-4403055210518M.html
-- ariel sunglasses for kids the little mermaid — https://www.disneystore.com/ariel-sunglasses-for-kids-the-little-mermaid-444021554751.html
-- ariel swim bag for kids the little mermaid — https://www.disneystore.com/ariel-swim-bag-for-kids-the-little-mermaid-444041218817.html
-- ariel swimsuit for girls the little mermaid — https://www.disneystore.com/ariel-swimsuit-for-girls-the-little-mermaid-5006057391260M.html
-- buzz lightyear inflatable costume for adults by disguise toy story — https://www.disneystore.com/buzz-lightyear-inflatable-costume-for-adults-by-disguise-toy-story-455001469460.html
-- buzz lightyear rash guard for kids toy story — https://www.disneystore.com/buzz-lightyear-rash-guard-for-kids-toy-story-2414057390935M.html
-- buzz lightyear sandals for kids toy story — https://www.disneystore.com/buzz-lightyear-sandals-for-kids-toy-story-4403055210515M.html
-- buzz lightyear sunglasses for kids toy story — https://www.disneystore.com/buzz-lightyear-sunglasses-for-kids-toy-story-444021555093.html
-- buzz lightyear swim bag for kids toy story — https://www.disneystore.com/buzz-lightyear-swim-bag-for-kids-toy-story-444041218657.html
-- buzz lightyear swim trunks for kids toy story — https://www.disneystore.com/buzz-lightyear-swim-trunks-for-kids-toy-story-2414057390953M.html
-- cars adaptive swim trunks for kids — https://www.disneystore.com/cars-adaptive-swim-trunks-for-kids-2414057390943M.html
-- cars rash guard for kids — https://www.disneystore.com/cars-rash-guard-for-kids-2414057390929M.html
-- cars swim trunks for kids — https://www.disneystore.com/cars-swim-trunks-for-kids-2414057390941M.html
-- cinderella faceted slipper earrings by crislu — https://www.disneystore.com/cinderella-faceted-slipper-earrings-by-crislu-7401057014058MS.html
-- cinderella swimsuit for girls three piece — https://www.disneystore.com/cinderella-swimsuit-for-girls-three-piece-5006057391268M.html
-- disney its a small world clockface earrings by crislu — https://www.disneystore.com/disney-its-a-small-world-clockface-earrings-by-crislu-400035100728.html
-- disney memorabilia bookshelf stainless steel 40 oz. tumbler with straw — https://www.disneystore.com/disney-memorabilia-bookshelf-stainless-steel-40-oz.-tumbler-with-straw-433111352209.html
-- disney princess slides for kids — https://www.disneystore.com/disney-princess-slides-for-kids-4403055210517M.html
-- disney princess sunglasses for kids — https://www.disneystore.com/disney-princess-sunglasses-for-kids-444021554836.html
-- disney princess swimsuit for girls — https://www.disneystore.com/disney-princess-swimsuit-for-girls-5006057391266M.html
-- disney princess swimsuit for girls three piece — https://www.disneystore.com/disney-princess-swimsuit-for-girls-three-piece-5006057391265M.html
-- disney princesses swim bag for kids — https://www.disneystore.com/disney-princesses-swim-bag-for-kids-444041218732.html
-- disneyland 70th anniversary vault collection figural ornament set — https://www.disneystore.com/disneyland-70th-anniversary-vault-collection-figural-ornament-set-436018333791.html
-- eeyore mini bean bag plush packet winnie the pooh 6 — https://www.disneystore.com/eeyore-mini-bean-bag-plush-packet-winnie-the-pooh-6-415162018167.html
-- elsa deluxe swimsuit for girls frozen three piece — https://www.disneystore.com/elsa-deluxe-swimsuit-for-girls-frozen-three-piece-5006057391263M.html
-- elsa sunglasses for kids frozen — https://www.disneystore.com/elsa-sunglasses-for-kids-frozen-444021554911.html
-- elsa swim bag for kids frozen — https://www.disneystore.com/elsa-swim-bag-for-kids-frozen-444041219074.html
-- figment light up magnetic shoulder plush 6 epcot — https://www.disneystore.com/figment-light-up-magnetic-shoulder-plush-6-epcot-415161148117.html
-- frozen slides for kids — https://www.disneystore.com/frozen-slides-for-kids-4403055210520M.html
-- frozen wearable blanket — https://www.disneystore.com/frozen-wearable-blanket-7002048135900MS.html
-- lightning mcqueen sandals for kids cars — https://www.disneystore.com/lightning-mcqueen-sandals-for-kids-cars-4403055210513M.html
-- lightning mcqueen swim bag for kids cars — https://www.disneystore.com/lightning-mcqueen-swim-bag-for-kids-cars-444041218404.html
-- lucky mini bean bag plush packet 101 dalmatians 6 — https://www.disneystore.com/lucky-mini-bean-bag-plush-packet-101-dalmatians-6-415162018242.html
-- mickey and minnie mouse crown ring set by crislu — https://www.disneystore.com/mickey-and-minnie-mouse-crown-ring-set-by-crislu-7002057014459M.html
-- mickey mouse 14 zip rash guard for kids — https://www.disneystore.com/mickey-mouse-14-zip-rash-guard-for-kids-2414057390924M.html
-- mickey mouse and friends wearable blanket — https://www.disneystore.com/mickey-mouse-and-friends-wearable-blanket-7002048135906MS.html
-- mickey mouse and friends wearable blanket blue — https://www.disneystore.com/mickey-mouse-and-friends-wearable-blanket-blue-7002048135908MS.html
-- mickey mouse black pave icon ring by crislu rose gold — https://www.disneystore.com/mickey-mouse-black-pave-icon-ring-by-crislu-rose-gold-7401057013577M.html
-- mickey mouse earrings by crislu — https://www.disneystore.com/mickey-mouse-earrings-by-crislu-400020678690.html
-- mickey mouse icon and fantasyland castle holiday puffer vest for women — https://www.disneystore.com/mickey-mouse-icon-and-fantasyland-castle-holiday-puffer-vest-for-women-5103107691430M.html
-- mickey mouse icon bracelet by crislu — https://www.disneystore.com/mickey-mouse-icon-bracelet-by-crislu-7401057017118MS.html
-- mickey mouse icon ring by crislu — https://www.disneystore.com/mickey-mouse-icon-ring-by-crislu-7002057014153M.html
-- mickey mouse icon rolling luggage large 30 12 — https://www.disneystore.com/mickey-mouse-icon-rolling-luggage-large-30-12-442041854721.html
-- mickey mouse icon rolling luggage small 21 — https://www.disneystore.com/mickey-mouse-icon-rolling-luggage-small-21-442041854646.html
-- mickey mouse slides for kids — https://www.disneystore.com/mickey-mouse-slides-for-kids-4403055210512M.html
-- mickey mouse swim bag for kids — https://www.disneystore.com/mickey-mouse-swim-bag-for-kids-444041218329.html
-- mickey mouse swim trunks for kids — https://www.disneystore.com/mickey-mouse-swim-trunks-for-kids-2414057390940M.html
-- minnie mouse adaptive swimsuit set for girls three piece — https://www.disneystore.com/minnie-mouse-adaptive-swimsuit-set-for-girls-three-piece-5006057391273M.html
-- minnie mouse big face halloween canvas tote — https://www.disneystore.com/minnie-mouse-big-face-halloween-canvas-tote-444040949897.html
-- minnie mouse icon swimsuit for girls — https://www.disneystore.com/minnie-mouse-icon-swimsuit-for-girls-5006057391272M.html
-- minnie mouse sandals for kids — https://www.disneystore.com/minnie-mouse-sandals-for-kids-4403055210516M.html
-- minnie mouse spa set for kids — https://www.disneystore.com/minnie-mouse-spa-set-for-kids-032281448752.html
-- minnie mouse swim bag for kids — https://www.disneystore.com/minnie-mouse-swim-bag-for-kids-444041219159.html
-- minnie mouse swimsuit for girls %C2%A0two piece — https://www.disneystore.com/minnie-mouse-swimsuit-for-girls-%C2%A0two-piece-5006057391270M.html
-- minnie mouse swimsuit set for girls three piece — https://www.disneystore.com/minnie-mouse-swimsuit-set-for-girls-three-piece-5006057391271M.html
-- minnie mouse wearable blanket — https://www.disneystore.com/minnie-mouse-wearable-blanket-7002048135910MS.html
-- moana deluxe swimsuit for girls three piece — https://www.disneystore.com/moana-deluxe-swimsuit-for-girls-three-piece-5006057391261M.html
-- moana sandals for kids — https://www.disneystore.com/moana-sandals-for-kids-4403055210519M.html
-- moana swim bag for kids — https://www.disneystore.com/moana-swim-bag-for-kids-444041218992.html
-- moana swimsuit for girls two piece — https://www.disneystore.com/moana-swimsuit-for-girls-two-piece-5006057391262M.html
-- simba mini bean bag plush packet the lion king 6 — https://www.disneystore.com/simba-mini-bean-bag-plush-packet-the-lion-king-6-415162018402.html
-- sleeping beauty reversible swimsuit for girls two piece — https://www.disneystore.com/sleeping-beauty-reversible-swimsuit-for-girls-two-piece-5006057391267M.html
-- spider man rash guard for kids — https://www.disneystore.com/spider-man-rash-guard-for-kids-2414057390932M.html
-- spider man slides for kids — https://www.disneystore.com/spider-man-slides-for-kids-4403055210514M.html
-- spider man sunglasses for kids — https://www.disneystore.com/spider-man-sunglasses-for-kids-444021555178.html
-- spider man swim bag for kids — https://www.disneystore.com/spider-man-swim-bag-for-kids-444041218572.html
-- spider man swim trunks for kids — https://www.disneystore.com/spider-man-swim-trunks-for-kids-2414057390944M.html
-- stitch spa set for kids lilo stitch — https://www.disneystore.com/stitch-spa-set-for-kids-lilo-stitch-032281448745.html
-- the mandalorian rash guard for kids star wars — https://www.disneystore.com/the-mandalorian-rash-guard-for-kids-star-wars-2414057390938M.html
-- the mandalorian swim trunks for kids star wars — https://www.disneystore.com/the-mandalorian-swim-trunks-for-kids-star-wars-2414057390955M.html
-- thunderbolt mini bean bag plush packet 101 dalmatians 6 — https://www.disneystore.com/thunderbolt-mini-bean-bag-plush-packet-101-dalmatians-6-415162018327.html
-- tinker bell swimsuit for girls peter pan — https://www.disneystore.com/tinker-bell-swimsuit-for-girls-peter-pan-5006057391269M.html
-- toulouse mini bean bag plush packet the aristocats 6 — https://www.disneystore.com/toulouse-mini-bean-bag-plush-packet-the-aristocats-6-415162023192.html
-- toy story wearable blanket — https://www.disneystore.com/toy-story-wearable-blanket-7002048135917MS.html
-- walt disney world 2027 photo album by arribas personalized — https://www.disneystore.com/walt-disney-world-2027-photo-album-by-arribas-personalized-409914872626.html
-- walt disney world 2027 photo frame by arribas 4 x 6 personalized — https://www.disneystore.com/walt-disney-world-2027-photo-frame-by-arribas-4-x-6-personalized-409914926831.html
-- walt disney world 2027 photo frame by arribas 8 x 10 personalized — https://www.disneystore.com/walt-disney-world-2027-photo-frame-by-arribas-8-x-10-personalized-409914860876.html
-- winnie the pooh mini bean bag plush packet 6 — https://www.disneystore.com/winnie-the-pooh-mini-bean-bag-plush-packet-6-415162018082.html
+## New in the full catalog (not on New Arrivals) (20)
+- beauty and the beast pullover sweatshirt for women disney parks — https://www.disneystore.com/beauty-and-the-beast-pullover-sweatshirt-for-women-disney-parks-5102057431559M.html
+- disney princess fleece pajama set for girls — https://www.disneystore.com/disney-princess-fleece-pajama-set-for-girls-5005057391256M.html
+- disney princess lifes a fairytale robe for kids — https://www.disneystore.com/disney-princess-lifes-a-fairytale-robe-for-kids-5005057391206M.html
+- grogu animatronic figure star wars limited release — https://www.disneystore.com/grogu-animatronic-figure-star-wars-limited-release-418141992267.html
+- mickey mouse and friends holiday pullover hoodie for adults — https://www.disneystore.com/mickey-mouse-and-friends-holiday-pullover-hoodie-for-adults-5201056301358M.html
+- mickey mouse icon disney parks fireworks murano charm by pandora — https://www.disneystore.com/mickey-mouse-icon-disney-parks-fireworks-murano-charm-by-pandora-443052166995.html
+- mickey mouse icon fair isle mini tote bag once upon a bag — https://www.disneystore.com/mickey-mouse-icon-fair-isle-mini-tote-bag-once-upon-a-bag-442031423333.html
+- mickey mouse icon puffer vest for adults — https://www.disneystore.com/mickey-mouse-icon-puffer-vest-for-adults-5202107691236M.html
+- mickey mouse icon wreath happy holidays spirit jersey for adults — https://www.disneystore.com/mickey-mouse-icon-wreath-happy-holidays-spirit-jersey-for-adults-5108058381410M.html
+- mickey mouse icon wreath lounge pants for women — https://www.disneystore.com/mickey-mouse-icon-wreath-lounge-pants-for-women-5104057391381M.html
+- mickey mouse keyboard fidget keychain bag charm — https://www.disneystore.com/mickey-mouse-keyboard-fidget-keychain-bag-charm-463511316747.html
+- minnie mouse fleece pajama set for girls — https://www.disneystore.com/minnie-mouse-fleece-pajama-set-for-girls-5005057391255M.html
+- minnie mouse winter vibes holiday ear headband for adults by baublebar — https://www.disneystore.com/minnie-mouse-winter-vibes-holiday-ear-headband-for-adults-by-baublebar-445032021942.html
+- stitch and scrump figural ornament lilo stitch — https://www.disneystore.com/stitch-and-scrump-figural-ornament-lilo-stitch-436011346118.html
+- sven plush disney babies frozen — https://www.disneystore.com/sven-plush-disney-babies-frozen-415163568357.html
+- the mandalorian and grogu squishmallows plush set star wars exclusive — https://www.disneystore.com/the-mandalorian-and-grogu-squishmallows-plush-set-star-wars-exclusive-415160274015.html
+- walt disney world logo holiday zip hoodie for adults navy — https://www.disneystore.com/walt-disney-world-logo-holiday-zip-hoodie-for-adults-navy-5201057431297M.html
+- winnie the pooh and pals 24 oz. stainless steel starbucks travel tumbler with straw — https://www.disneystore.com/winnie-the-pooh-and-pals-24-oz.-stainless-steel-starbucks-travel-tumbler-with-straw-433131282906.html
+- winnie the pooh and pals halloween pullover sweatshirt for women exclusive — https://www.disneystore.com/winnie-the-pooh-and-pals-halloween-pullover-sweatshirt-for-women-exclusive-5102056301375M.html
+- winnie the pooh and pals holiday spirit jersey for adults — https://www.disneystore.com/winnie-the-pooh-and-pals-holiday-spirit-jersey-for-adults-5108058381550M.html
 
 ## Price changes (New Arrivals items) (0)
 - none
@@ -97,20 +37,22 @@ New Arrivals grid: 252 items scanned (site says 252) · Featured/Coming Soon pag
 ## Stock changes (New Arrivals items) (0)
 - none
 
-## Rotated off the New Arrivals page (1)
-- Dumbo Loungefly Crossbody Bag — https://www.disneystore.com/dumbo-loungefly-crossbody-bag-442091473736.html
+## Rotated off the New Arrivals page (0)
+- none
 
-## Removed from the catalog sitemap (12)
-- a twisted tale classics three book set — https://www.disneystore.com/a-twisted-tale-classics-three-book-set-470023371409.html
-- disney princess puffer jacket for girls — https://www.disneystore.com/disney-princess-puffer-jacket-for-girls-5004107691239M.html
-- mickey and minnie mouse halloween pastel pumpkin light up decor large 20 — https://www.disneystore.com/mickey-and-minnie-mouse-halloween-pastel-pumpkin-light-up-decor-large-20-434080861266.html
-- mickey mouse and friends holiday canvas tote bag — https://www.disneystore.com/mickey-mouse-and-friends-holiday-canvas-tote-bag-442031422831.html
-- mickey mouse icon puffer vest for adults — https://www.disneystore.com/mickey-mouse-icon-puffer-vest-for-adults-5202107691236M.html
-- mickey mouse icon wreath lounge pants for women — https://www.disneystore.com/mickey-mouse-icon-wreath-lounge-pants-for-women-5104057391381M.html
-- minnie mouse snowflake ear headband for adults by baublebar — https://www.disneystore.com/minnie-mouse-snowflake-ear-headband-for-adults-by-baublebar-445032022284.html
-- santa mickey mouse and friends plush wristlet purse and coin purse set — https://www.disneystore.com/santa-mickey-mouse-and-friends-plush-wristlet-purse-and-coin-purse-set-442051146212.html
-- teacup glass ornament mad tea party alice in wonderland — https://www.disneystore.com/teacup-glass-ornament-mad-tea-party-alice-in-wonderland-436010871734.html
-- walt disney world 2026 photo album by arribas personalized — https://www.disneystore.com/walt-disney-world-2026-photo-album-by-arribas-personalized-409914872626.html
-- walt disney world 2026 photo frame by arribas 4 x 6 personalized — https://www.disneystore.com/walt-disney-world-2026-photo-frame-by-arribas-4-x-6-personalized-409914926831.html
-- walt disney world 2026 photo frame by arribas 8 x 10 personalized — https://www.disneystore.com/walt-disney-world-2026-photo-frame-by-arribas-8-x-10-personalized-409914860876.html
+## Removed from the catalog sitemap (14)
+- anger pullover sweatshirt for adults inside out 2 — https://www.disneystore.com/anger-pullover-sweatshirt-for-adults-inside-out-2-7807107060551M.html
+- disney memorabilia bookshelf stainless steel 40 oz. tumbler with straw — https://www.disneystore.com/disney-memorabilia-bookshelf-stainless-steel-40-oz.-tumbler-with-straw-433111352209.html
+- disney princess elisa short necklace by kendra scott abalone — https://www.disneystore.com/disney-princess-elisa-short-necklace-by-kendra-scott-abalone-196088897226.html
+- disneyland logo baseball cap for adults maroon — https://www.disneystore.com/disneyland-logo-baseball-cap-for-adults-maroon-445000740233.html
+- fantasyland castle happy place bracelet by little words project — https://www.disneystore.com/fantasyland-castle-happy-place-bracelet-by-little-words-project-4300107860541M.html
+- maleficent light up waterball by enesco sleeping beauty — https://www.disneystore.com/maleficent-light-up-waterball-by-enesco-sleeping-beauty-028399468300.html
+- mickey mouse ear hooded jacket for adults by columbia — https://www.disneystore.com/mickey-mouse-ear-hooded-jacket-for-adults-by-columbia-5202107601210M.html
+- minnie mouse big face halloween canvas tote — https://www.disneystore.com/minnie-mouse-big-face-halloween-canvas-tote-444040949897.html
+- santa mickey mouse zip hoodie for kids — https://www.disneystore.com/santa-mickey-mouse-zip-hoodie-for-kids-2402106030861M.html
+- sebastian soft shell multi chrome highlighter by colourpop the little mermaid — https://www.disneystore.com/sebastian-soft-shell-multi-chrome-highlighter-by-colourpop-the-little-mermaid-192250054022.html
+- stitch as hades plush keychain bag charm hercules disney villains 7 12 disney store japan — https://www.disneystore.com/stitch-as-hades-plush-keychain-bag-charm-hercules-disney-villains-7-12-disney-store-japan-463511241742.html
+- thats so raven logo pullover sweatshirt for adults — https://www.disneystore.com/thats-so-raven-logo-pullover-sweatshirt-for-adults-7807107060906M.html
+- the emperors new groove kuzcotopia pullover sweatshirt for adults — https://www.disneystore.com/the-emperors-new-groove-kuzcotopia-pullover-sweatshirt-for-adults-7807107060775M.html
+- the wizards of waverly place cast pullover sweatshirt for adults — https://www.disneystore.com/the-wizards-of-waverly-place-cast-pullover-sweatshirt-for-adults-7807107060915M.html
 
